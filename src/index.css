@@ -1,0 +1,355 @@
+/* Reset and Box Sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 0;
+}
+
+/* Full Page Background */
+.hero-section {
+  background-image: url(./assets/backgroundofall.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  height: 100vh;
+}
+
+
+/* Root Container */
+#root {
+  margin: 0;
+}
+
+/* Hero Section Typography */
+.heading-xl {
+  font-size: 40px;
+  margin: 0 0 30px 10px;
+  color: #1e0801;
+ 
+}
+
+.paragraph {
+  font-size: larger;
+  width: 70%;
+  margin-left: 30px;
+  font-weight: 600;
+  color: rgb(15, 9, 9);
+  word-wrap: break-word;
+  line-height: 1.6;
+}
+
+.p2 {
+  font-size: x-large;
+  color: rgb(18, 12, 10);
+  font-weight: 700;
+  margin: 20px 0 0 30px;
+  width: 70%;
+}
+
+/* Spacing for Hero Banner Content */
+.banner-inner {
+  margin-top: 0px;
+}
+
+
+
+/* Navbar Styling */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+ 
+}
+.india-page{
+background-color: rgb(208, 193, 175);
+}
+/* Optional: Set card width to ensure only 3 per row on large screens */
+.card-grid > * {
+  flex: 1 1  calc(33.33% - 40px); /* 3 cards per row with 20px gap on each side */
+  max-width: 300px; /* Limit max size for consistency */
+}
+
+
+.recipe-card {
+  width: 300px;
+  height: 320px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.recipe-card:hover {
+  transform: scale(1.03);
+}
+
+.recipe-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.recipe-content {
+  padding: 15px;
+}
+
+.recipe-title {
+  font-size: 1.5rem;
+  color: #ff4d00;
+  margin-bottom: 10px;
+}
+
+.recipe-description {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* MODAL STYLES */
+.recipe-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.recipe-modal {
+  background: #fff;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  padding: 20px;
+  position: relative;
+  animation: zoomIn 0.3s ease;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.modal-title {
+  font-size: 2rem;
+  color: #ff4d00;
+  margin-bottom: 15px;
+}
+
+.modal-description {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+header {
+  height: 4rem;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(139, 69, 19, 0.4);
+  opacity: 0.95;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+   background-image: url("https://media.istockphoto.com/id/873286578/photo/texture-wooden-background-top-view-with-space-for-your-text.jpg?s=612x612&w=0&k=20&c=uBCJgxCEk0ppMiMTnxPG8ucSH-be5bhw5IPFP6hPjhM=");
+   background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Layout Container */
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  height: 100%;
+  padding: 0 ;
+ 
+}
+
+/* Grid Utilities */
+.grid {
+  display: grid;
+}
+
+.navbar-grid {
+  grid-template-columns: 0.5fr 1fr;
+  align-items: center;
+  height: 100%;
+}
+
+/* Logo Section */
+.logo {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.logo img {
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+/* Brand Name */
+.name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1e0801;
+}
+
+/* Navigation Links */
+nav ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: rgb(55, 35, 9);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: larger;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: rgb(198, 60, 60);
+}
+.mexi-page{
+  background-color: rgb(245, 219, 228);
+}
+.italian-page{
+  background-color: rgb(235, 219, 245);
+}
+.ko-page{
+  background-color: rgb(241, 245, 219);
+}
+/* signup and login */
+.form-container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  background: #ffffffcc;
+  box-shadow: 0 0 10px #ccc;
+  border-radius: 10px;
+  text-align: center;
+}
+.form-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+.form-container button {
+  padding: 10px 20px;
+  background: tomato;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.form-container button:hover {
+  background: #ff9900;
+}
+
+.btn-signup,
+.btn-login {
+  padding: 6px 14px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-signup {
+  background-color: #ff7043; /* orange */
+  color: white;
+}
+
+.btn-signup:hover {
+  background-color: #e65100;
+}
+
+.btn-login {
+  background-color: #fff;
+  border: 2px solid #ff7043;
+  color: #ff7043;
+}
+
+.btn-login:hover {
+  background-color: #ff7043;
+  color: white;
+}
+/* search button */
+.search-input {
+  padding: 6px 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 180px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: tomato;
+}
+.search-input::placeholder {
+  color: #666;
+
+}
+.all-page{
+  background-color: rgb(174, 224, 224);
+}
+.nav-wrapper{
+  display: flex;
+ 
+    gap: 25px;
+    align-items: center;
+    margin-left: 160px;
+}

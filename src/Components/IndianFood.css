@@ -1,0 +1,20 @@
+/* .india-page {
+  padding: 40px 20px;
+  background-color: #fff8f0;
+  min-height: 100vh;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Media query for smaller screens (like mobile) */
+/* @media (max-width: 600px) {
+  .card-grid {
+    grid-template-columns: 1fr; /* Force single column */
+  /* }
+} */  
